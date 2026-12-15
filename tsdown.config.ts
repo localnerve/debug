@@ -13,6 +13,9 @@ export default defineConfig({
   name: "debug",
   minify: true,
   fixedExtension: false,
+  treeshake: {
+    propertyReadSideEffects: false,
+  },
   hooks: {
     "build:done": async () => {
       const process = spawn("npm", ["run", "size"], { shell: true })
