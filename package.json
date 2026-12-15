@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/debug",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "Tiny debug tool (~500 bytes) for terminal and browser inspired by debug-js/debug API.",
   "author": "Willy Brauner",
   "maintainers": [
@@ -53,9 +53,9 @@
   },
   "devDependencies": {
     "@size-limit/preset-small-lib": "^14.3.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "size-limit": "^14.3.0",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2"
   },
   "prettier": {
@@ -65,7 +65,7 @@
     {
       "name": "@localnerve/debug",
       "path": "dist/index.js",
-      "limit": "665 B"
+      "limit": "660 B"
     }
   ],
   "allowScripts": {
